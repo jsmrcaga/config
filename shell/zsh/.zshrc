@@ -166,3 +166,9 @@ function t() {
 if [[ -f "$__dirname/.zshrc-override.sh" ]]; then
 	source "$__dirname/.zshrc-override.sh"
 fi
+
+function gti() {
+	echo "Learn to write" >&2
+	return 1
+
+}
