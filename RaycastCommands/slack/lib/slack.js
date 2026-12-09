@@ -50,7 +50,15 @@ class Slack {
 		});
 	}
 
-	status({ emoji:status_emoji='', status:status_text='', expires=null }={}) {
+	status({ emoji:status_emoji='', status:status_text='', expires=null, set_name=true }={}) {
+		let name = {};
+		if(set_name) {
+			name = {
+				first_name: 'Jo',
+				last_name: 'Colina'
+			};
+		}
+
 		return this.request('/api/users.profile.set', {
 			method: 'POST',
 			body: JSON.stringify({
@@ -58,6 +66,7 @@ class Slack {
 					status_emoji,
 					status_text,
 					status_expiration: expires ? Math.floor(expires.getTime()/1000) : 0,
+					...name
 				}
 			})
 		});
