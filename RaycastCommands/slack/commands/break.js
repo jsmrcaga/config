@@ -8,7 +8,7 @@
 // Optional parameters:
 // @raycast.icon 🕛
 // @raycast.packageName Jo - Scripts
-// @raycast.needsConfirmation true
+// @raycast.needsConfirmation false
 
 // Documentation:
 // @raycast.description Set Slack status to `🕛`

@@ -8,7 +8,7 @@
 // Optional parameters:
 // @raycast.icon 📆
 // @raycast.packageName Jo - Scripts
-// @raycast.needsConfirmation true
+// @raycast.needsConfirmation false
 // @raycast.argument1 { "type": "text", "placeholder": "15 min", "percentEncoded": false, "optional": true, "secure": false }
 
 // Documentation:
