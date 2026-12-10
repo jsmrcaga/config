@@ -19,7 +19,9 @@ const slack = require('../lib');
 return slack.request('/api/users.profile.set', {
 	method: 'POST',
 	body: JSON.stringify({
-		first_name: 'Jo',
-		last_name: 'Colina'
+		profile: {
+			first_name: 'Jo',
+			last_name: 'Colina'
+		}
 	})
 });
