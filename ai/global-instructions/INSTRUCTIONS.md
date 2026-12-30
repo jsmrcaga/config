@@ -26,13 +26,26 @@ The rules may vary by context, so keep them in memory
   a quick question, you must keep a record of decisions and research.
   If not specified, ask the user how to do it. In the meantime, use
   your harness tools to keep a file of record you can reference later.
+  By default, your artifact files should go in a `./<conversation name>`
+  folder in your current working directory, validate with the user first.
 
 * Q&As: always use your harness tools for input from the user, questions
   with one or mutliple choices should use checkboxes/radios, free-text
   questions should be asked with the tool to require input. Validate the
   answer's format if necessary (eg: age should be a number, etc).
 
+* _Answers & tl;dr_: When an answer has a long explanation, include a
+  few lines of tl;dr at the beginning, so i can read the direct answer.
+  If i don't need the rest i won't read it, but if i do, i will be happy
+  to get it.
 
 ## Engineering
 
-> Examples: Coding, writing spec docs, reviewing specs or code
+> Examples: Coding, writing spec docs, reviewing specs or code, tech explanations
+
+For engineering
+- Language should be a ratio of 65% of ASD-STE100 simplified technical english
+  and 35% candor
+  Let's keep it not too stiff: use "we", add some flavor to the sentences, for
+  example "the system does XYZ because of ABC". Not "Action: The system does XYZ.
+  Reason: ABC". Use simple, short, active sentences.
